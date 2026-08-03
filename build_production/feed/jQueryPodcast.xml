@@ -1,23 +1,23 @@
-<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
 	<channel>
 		<atom:link href="http://podcast.jquery.com/feed/jQueryPodcast.xml" rel="self" type="application/rss+xml" />
 		<title>The Official jQuery Podcast</title>
 		<link>http://podcast.jquery.com</link>
 		<language>en-us</language>
 		<itunes:explicit>no</itunes:explicit>
-		<copyright>&#x2117; &amp; &#xA9; 2010 jQuery Foundation</copyright>
+		<copyright>&#x2117; &amp; &#xA9; jQuery Foundation</copyright>
 		<itunes:subtitle>Weekly interviews and news with key jQuery community members.</itunes:subtitle>
-		<itunes:author>Ralph Whitbeck</itunes:author>
+		<itunes:author>Ralph Whitbeck &amp; Rey Bango</itunes:author>
 		<itunes:summary>A weekly show that aims to interview key members of the jQuery Community and present jQuery news from the past week.  The show is co-hosted by Ralph Whitbeck and Rey Bango both members of the jQuery Developer Relations team.</itunes:summary>
 		<description>A weekly show that aims to interview key members of the jQuery Community and present jQuery news from the past week.  The show is co-hosted by Ralph Whitbeck and Rey Bango both members of the jQuery Developer Relations team.  </description>
 		<itunes:owner>
-			<itunes:name>Ralph Whitbeck</itunes:name>
+			<itunes:name>Ralph Whitbeck &amp; Rey Bango</itunes:name>
 			<itunes:email>podcast@jquery.com</itunes:email>
 		</itunes:owner>
 		<itunes:image href="https://podcast.jquery.com/wp-content/uploads/2010/09/jquerypodcast.png" />
+		<itunes:keywords>jQuery,JavaScript</itunes:keywords>
 		<itunes:category text="Technology">
 			<itunes:category text="Tech News" />
-			<itunes:category text="Software How-To" />
 		</itunes:category>
 		<item>
 			<title>46 - Q&amp;A Panel from jQCon</title>
